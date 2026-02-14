@@ -1,0 +1,105 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+min-height:100vh;
+background:#5b4999;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+padding:20px;
+}
+
+.card{
+background:rgb(255, 255, 255);
+display:flex;
+max-width:700px;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 20px 40px rgba(13, 13, 13, 0.12);
+animation:slide 1s ease;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+@keyframes slide{
+from{
+opacity:0;
+transform:translateX(-40px);
+}
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+.image{
+width:45%;
+}
+
+.image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.content{
+width:55%;
+padding:40px;
+}
+
+.role{
+color:#777;
+margin:5px 0;
+}
+
+.about{
+font-size:14px;
+color:#555;
+margin:15px 0;
+line-height:1.5;
+}
+
+.skills{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.skills span{
+background:#4a44b3;
+color:white;
+padding:6px 14px;
+border-radius:20px;
+font-size:12px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:700px){
+.card{
+flex-direction:column;
+}
+
+.image,.content{
+width:100%;
+}
+
+.image{
+height:250px;
+}
+
+.content{
+padding:25px;
+}
+}
